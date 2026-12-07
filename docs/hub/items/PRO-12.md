@@ -32,6 +32,11 @@ tareas:
     asignado: null
     hecha: false
     depende_de: null
+  - id: T5
+    titulo: Botón para reproducir y pausar videos
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
 
