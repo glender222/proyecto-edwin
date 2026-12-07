@@ -27,8 +27,8 @@ tareas:
 ramas_vinculadas: []
 ---
 
-**Meta:** la segunda vez, abrir y listo, sin escanear.
+**Meta:** la segunda vez, abrir la app y controlar, sin escanear.
 
 Solo conviene en la laptop propia. En una PC compartida (aula, laboratorio), recordar celulares permitiría que alguien controle la exposición del siguiente, por eso la opción va apagada por defecto.
 
-**Orden:** después de PRO-10, porque usa la misma clave de la laptop.
+**Orden:** después de PRO-1 T5, porque usa la misma capacidad de la laptop para reabrir su sala. No depende de PRO-10.
