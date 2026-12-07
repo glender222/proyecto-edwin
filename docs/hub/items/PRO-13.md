@@ -7,7 +7,7 @@ owner: glender222
 modulos:
   - android/app/src/main/kotlin
   - android/app/src/main/AndroidManifest.xml
-  - lib/core/remote
+  - lib/core/remote/bluetooth_client.dart
   - lib/features/connect/presentation/connect_screen.dart
 tareas:
   - id: T1
@@ -32,3 +32,16 @@ tareas:
     depende_de: T2
 ramas_vinculadas: []
 ---
+
+**Para qué:** que la laptop no necesite ningún programa. El celular se conecta como un teclado Bluetooth, igual que los punteros de presentación, y envía las mismas teclas. No usa internet ni el servidor.
+
+**Límites**
+- Necesita Android 9 o superior, y no todos los modelos lo traen.
+- iPhone no permite que una app haga de teclado: ahí queda el QR.
+- La PC necesita Bluetooth.
+- Android corta la conexión si la app deja de estar en pantalla, así que el celular tiene que quedarse encendido.
+- El celular no ve qué programa está abierto; por eso la persona lo elige (PRO-12 T4).
+
+**Primero T1.** Si no funciona en equipos reales, este ítem se cancela y seguimos con el QR.
+
+Fuentes: [documentación de Android](https://developer.android.com/reference/android/bluetooth/BluetoothHidDevice), [foro de Apple](https://developer.apple.com/forums/thread/858265).
