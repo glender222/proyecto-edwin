@@ -22,7 +22,7 @@ tareas:
   - id: T3
     titulo: App móvil con escáner QR, conexión manual y control remoto
     asignado: null
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T4
     titulo: Publicar el repositorio en GitHub
