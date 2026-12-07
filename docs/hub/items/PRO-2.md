@@ -1,7 +1,7 @@
 ---
 id: PRO-2
 tipo: bug
-titulo: La app móvil deja de reconectar tras el primer intento fallido
+titulo: La app móvil se queda trabada si la conexión falla una vez
 estado: propuesta
 owner: glender222
 modulos:
@@ -30,3 +30,15 @@ tareas:
     depende_de: null
 ramas_vinculadas: []
 ---
+
+**Prioridad 1.** Es lo que más rompe el flujo de controlar la presentación.
+
+**Qué pasa hoy** (comprobado con la interfaz real)
+- Si el primer escaneo falla, los siguientes no hacen nada aunque todo funcione. Solo sirve cerrar y abrir la app.
+- Tras un corte de 5 s, la app no vuelve a conectar y el botón para escanear otra vez tampoco responde.
+- El celular muestra «Conectado» y «✓» aunque la laptop esté apagada.
+- La pantalla se apaga sola y hay que desbloquear el celular para pasar la siguiente diapositiva.
+
+**Causa del bloqueo:** en `lib/core/remote/remote_client.dart`, `_closeChannel()` espera `sink.close()`, que con `web_socket_channel` 3.0.3 nunca termina si el canal no llegó a conectar.
+
+**Cómo debe quedar:** reintenta sola sin límite, reconecta al desbloquear, muestra si la laptop de verdad responde y solo pone «✓» cuando la laptop presionó la tecla (necesita PRO-1 T5 y PRO-3 T4).
