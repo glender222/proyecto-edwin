@@ -23,7 +23,7 @@ tareas:
     hecha: false
     depende_de: T1
   - id: T3
-    titulo: "App de escritorio: QR como enlace, confirmar la conexión y minimizarse sola"
+    titulo: "App de escritorio: mostrar el QR como enlace"
     asignado: null
     hecha: false
     depende_de: T1
