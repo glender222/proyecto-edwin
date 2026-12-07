@@ -1,10 +1,12 @@
 ---
 id: PRO-12
-tipo: bug
-titulo: Los botones «Iniciar» y «Negro» no sirven en todos los programas
+tipo: feature
+titulo: "Controlar cada programa: PowerPoint, Google Slides, Canva, PDF y videos"
 estado: propuesta
 owner: glender222
 modulos:
+  - lib/features/remote/presentation/remote_screen.dart
+  - lib/core/remote/remote_models.dart
   - desktop-app/injector_windows.go
   - desktop-app/injector_linux.go
   - laptop-receiver/key_injector.mjs
@@ -28,15 +30,19 @@ tareas:
 ramas_vinculadas: []
 ---
 
-**Qué pasa hoy:** «Iniciar» siempre envía F5 y «Negro» siempre envía B, sin mirar qué programa está al frente.
+**Meta:** un solo control que sirva con lo que la gente usa para exponer, incluido reproducir y pausar videos.
 
-| Programa | Iniciar | Pantalla negra con B |
-|---|---|---|
-| PowerPoint de escritorio | F5 | sí |
-| Google Slides | Ctrl+F5 (F5 solo recarga la página) | sí |
-| PowerPoint web | Ctrl+F5 (F5 solo recarga la página) | no figura en su ayuda |
-| Canva | por confirmar | no: desenfoca (por confirmar) |
+**Qué pasa hoy:** «Iniciar» siempre envía F5 y «Negro» siempre envía B, sin mirar el programa. No hay botón de video.
 
-«Siguiente» y «Atrás» usan las flechas, que sirven en todos.
+| Programa | Pasar | Iniciar | Video | Pantalla negra |
+|---|---|---|---|---|
+| PowerPoint de escritorio | flechas | F5 | Alt+P (solo videos insertados desde un archivo, no en línea) | B |
+| Google Slides | flechas | Ctrl+F5 | K (por probar mientras se presenta) | B |
+| PowerPoint web | flechas | Ctrl+F5 | no figura | no figura |
+| Canva | flechas | Ctrl+Alt+P (por probar) | Espacio (por probar) | no: B desenfoca |
+| PDF en Chrome | flechas (probado en Chromium) | botón Presentar | no aplica | no tiene |
+| PDF en Adobe Reader | flechas (por probar) | Ctrl+L | no aplica | por confirmar |
 
-Sale de la ayuda oficial de [Google Slides](https://support.google.com/docs/answer/1696717?hl=en) y [PowerPoint](https://support.microsoft.com/en-us/office/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0). **Falta probarlo en los programas reales (T3).**
+**Cómo debe quedar:** la persona elige una vez con qué expone, la app lo recuerda y muestra solo los botones que sirven ahí.
+
+Fuentes: [Google Slides](https://support.google.com/docs/answer/1696717?hl=en), [PowerPoint](https://support.microsoft.com/en-us/topic/use-keyboard-shortcuts-to-deliver-powerpoint-presentations-1524ffce-bd2a-45f4-9a7f-f18b992b93a0). Lo de Canva sale de listas de terceros. **Falta probar en los programas reales (T3).**
