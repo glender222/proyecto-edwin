@@ -54,3 +54,28 @@ tareas:
     depende_de: T3
 ramas_vinculadas: []
 ---
+
+**Meta:** que alguien que nunca usó PresentaControl controle su presentación en segundos, solo con la cámara del celular.
+
+**Flujo**
+1. La laptop muestra el QR. El QR es un enlace `https://…/c#CLAVE` y la clave la genera la laptop.
+2. La cámara normal del celular abre el enlace y aparece el control en el navegador (Android y iPhone).
+3. La laptop confirma «Celular conectado» y la ventana se minimiza sola.
+
+**Diseño propuesto (pendiente de aprobar)**
+- La sala se deriva de la clave, así que el servidor no guarda nada: si se reinicia, todos se reconectan solos.
+- La laptop guarda la lista de celulares admitidos. El QR se cierra al entrar el primero, para que nadie del público tome el control.
+- El celular solo confirma un toque cuando la laptop responde que presionó la tecla.
+- El servidor revisa cada 4 s que las conexiones sigan vivas.
+- Página HTML propia (unos 2 KB comprimida) en lugar de Flutter web (unos 2,9 MB).
+- El QR y las apps actuales siguen funcionando durante el cambio.
+
+**Medido en un prototipo** (navegador emulado, con la latencia real de 157 ms)
+- Del enlace a «Listo»: 1,1 s.
+- Del toque a la tecla: 160 ms.
+- Servidor reiniciado: vuelve solo en 1,5 s.
+- Celular 5 s sin red: vuelve solo en 3,5 s.
+
+Falta probar en celulares reales (T8).
+
+**Orden:** después de PRO-1 (mismo `server.mjs`) y de PRO-5 (sin HTTPS el navegador no deja mantener la pantalla encendida). La T3 resuelve también lo principal de PRO-3.
