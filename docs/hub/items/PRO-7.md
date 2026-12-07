@@ -24,5 +24,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: T1
+  - id: T4
+    titulo: Publicar el programa de Windows en Microsoft Store (MSIX), con ícono y nombre propios
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
