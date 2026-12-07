@@ -23,5 +23,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: T1
+  - id: T4
+    titulo: Confirmar al celular cada tecla presionada y descartar las atrasadas
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
