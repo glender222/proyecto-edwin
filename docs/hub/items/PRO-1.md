@@ -1,0 +1,32 @@
+---
+id: PRO-1
+tipo: bug
+titulo: Reforzar la estabilidad y validación del servidor
+estado: propuesta
+owner: glender222
+modulos:
+  - laptop-receiver/server.mjs
+  - laptop-receiver/test/server.test.mjs
+tareas:
+  - id: T1
+    titulo: Validar las entradas HTTP y WebSocket y manejar sus errores
+    asignado: null
+    hecha: false
+    depende_de: null
+  - id: T2
+    titulo: Agregar límites de uso y de tamaño de mensajes
+    asignado: null
+    hecha: false
+    depende_de: null
+  - id: T3
+    titulo: Revisar el acceso a la sala por defecto en modo nube
+    asignado: null
+    hecha: false
+    depende_de: null
+  - id: T4
+    titulo: Cubrir los casos de error con pruebas
+    asignado: null
+    hecha: false
+    depende_de: T1
+ramas_vinculadas: []
+---
