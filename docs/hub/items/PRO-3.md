@@ -28,5 +28,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: null
+  - id: T5
+    titulo: Minimizar la ventana sola cuando se conecta el celular
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
