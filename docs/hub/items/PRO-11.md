@@ -6,7 +6,6 @@ estado: propuesta
 owner: glender222
 modulos:
   - desktop-app/protocol.go
-  - laptop-receiver/public/control.html
   - lib/core/remote/remote_client.dart
 tareas:
   - id: T1
