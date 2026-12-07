@@ -29,5 +29,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: null
+  - id: T5
+    titulo: Quitar el conector .bat que ejecuta PowerShell
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
