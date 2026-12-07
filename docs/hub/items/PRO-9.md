@@ -12,7 +12,7 @@ tareas:
   - id: T1
     titulo: Servidor web y relay con varias salas y QR
     asignado: null
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T2
     titulo: App de escritorio para Windows y Linux
