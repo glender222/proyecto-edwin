@@ -18,5 +18,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: T1
+  - id: T3
+    titulo: Detectar una conexión muerta y mostrar si la laptop de verdad responde
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
