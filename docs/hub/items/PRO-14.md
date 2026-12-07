@@ -2,17 +2,19 @@
 id: PRO-14
 tipo: feature
 titulo: Conectar con un código de 6 números
-estado: propuesta
+estado: en_curso
 owner: glender222
 modulos:
   - laptop-receiver/server.mjs
+  - laptop-receiver/test/server.test.mjs
   - laptop-receiver/public
-  - desktop-app/protocol.go
-  - desktop-app/ui_windows.go
-  - desktop-app/ui_linux.go
-  - lib/features/connect/presentation/connect_screen.dart
-  - lib/core/remote
-  - lib/core/config/app_config.dart
+  - desktop-app
+  - lib/features
+  - lib/core
+  - lib/app
+  - test
+  - android/app/src/main/kotlin/com/glender/slideqr/MainActivity.kt
+  - README.md
 tareas:
   - id: T1
     titulo: "Servidor: entrar con el código, un celular a la vez y límite de intentos"
@@ -36,3 +38,13 @@ tareas:
     depende_de: T3
 ramas_vinculadas: []
 ---
+
+**Meta:** el ponente escribe 6 números en la app y ya controla la presentación desde el escenario.
+
+**Cómo funciona**
+1. La laptop que proyecta muestra un código grande.
+2. El ponente lo escribe en la app. El código desaparece de la pantalla y nadie más puede entrar con él.
+3. Si se corta la red o se cierra la app, vuelve sola, sin escribir el código otra vez.
+4. Para el siguiente, quien maneja la laptop pulsa «Nuevo ponente».
+
+Incluye lo que hace falta para que sea confiable en vivo: PRO-1 (T1, T2 y T5), PRO-2, PRO-3 y PRO-12.
