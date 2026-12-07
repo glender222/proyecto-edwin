@@ -17,7 +17,7 @@ tareas:
   - id: T2
     titulo: App de escritorio para Windows y Linux
     asignado: null
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T3
     titulo: App móvil con escáner QR, conexión manual y control remoto
