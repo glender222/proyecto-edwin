@@ -22,5 +22,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: null
+  - id: T4
+    titulo: Hacer que la prueba de descargas no dependa de ejecutables ya compilados (falla en un clon limpio)
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
