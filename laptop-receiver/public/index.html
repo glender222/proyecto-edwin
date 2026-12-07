@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PresentaControl — Controla tus diapositivas desde el celular</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>PresentaControl</span>
+        </a>
+        <div class="header-status">
+          <span id="connection-pill" class="status-tag status-waiting">
+            <span class="status-dot"></span>
+            <span id="connection-label">Esperando teléfono</span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div class="workspace">
+        <section class="intro-column">
+          <p class="eyebrow">Control remoto por QR para exposiciones</p>
+          <h1>Pasa tus diapositivas desde el celular, sin acercarte a la laptop.</h1>
+          <p class="lead">
+            Olvídate del teclado o del "siguiente, siguiente". Abre la app en tu computadora,
+            escanea el código QR con tu teléfono y controla PowerPoint, Canva, Google Slides
+            o cualquier PDF en pantalla completa.
+          </p>
+
+          <div class="download-panel">
+            <h2>Descargar para tu computadora</h2>
+            <p class="panel-note">
+              Un solo archivo sin instalaciones ni consola. Ábrelo y escanea el QR que aparece en pantalla.
+            </p>
+            <div id="download-buttons" class="download-buttons">
+              <a
+                id="btn-download-win"
+                href="/downloads/PresentaControl.exe"
+                class="btn btn-primary"
+              >
+                <span class="btn-title">Descargar para Windows (.exe)</span>
+                <span id="win-meta" class="btn-meta">Windows 10 / 11</span>
+              </a>
+              <a
+                id="btn-download-linux"
+                href="/downloads/PresentaControl-linux"
+                class="btn btn-secondary"
+              >
+                <span class="btn-title">Descargar para Linux</span>
+                <span id="linux-meta" class="btn-meta">Linux x86_64</span>
+              </a>
+            </div>
+            <details class="help-disclosure">
+              <summary>¿Es tu primera vez abriendo la app en Windows?</summary>
+              <p>
+                Si Windows muestra el aviso de archivo nuevo sin firma comercial, haz clic en
+                <strong>Más información</strong> y luego en <strong>Ejecutar de todas formas</strong>.
+                Solo te lo pedirá la primera vez.
+              </p>
+            </details>
+          </div>
+
+          <ol class="steps-list">
+            <li>
+              <strong>1. Abre PresentaControl en tu laptop</strong>
+              <span>Muestra un código QR único listo para vincular.</span>
+            </li>
+            <li>
+              <strong>2. Escanea el QR con la app del celular</strong>
+              <span>Funciona aunque el teléfono use 4G/5G y la laptop Wi-Fi.</span>
+            </li>
+            <li>
+              <strong>3. Proyecta donde quieras</strong>
+              <span>Minimiza la ventanita y abre PowerPoint, Canva o PDF en pantalla completa.</span>
+            </li>
+          </ol>
+        </section>
+
+        <section class="web-column">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>O presenta directo desde esta pestaña</h2>
+                <p class="card-sub">Si no puedes descargar nada en una laptop prestada, carga tus imágenes aquí.</p>
+              </div>
+              <button id="new-room-btn" type="button" class="link-btn">Cambiar código</button>
+            </div>
+
+            <div class="qr-row">
+              <div class="qr-box">
+                <img id="qr-image" alt="Código QR de esta pestaña" width="184" height="184" />
+              </div>
+              <div class="qr-side">
+                <div class="room-chip">
+                  Sala <strong id="room-code">----</strong>
+                </div>
+                <p class="qr-tip">
+                  Escanea este QR si vas a proyectar las diapositivas directamente en esta ventana del navegador.
+                </p>
+                <p id="ws-health-text" class="ws-note">Conectando...</p>
+              </div>
+            </div>
+
+            <div class="stage-wrap">
+              <div class="stage-bar">
+                <label class="file-trigger">
+                  Cargar imágenes (.png / .jpg)
+                  <input id="slide-upload-input" type="file" accept="image/*" multiple hidden />
+                </label>
+                <span id="demo-counter" class="slide-count">1 / 5</span>
+              </div>
+
+              <div class="stage" id="demo-stage">
+                <img id="demo-image" class="stage-img" alt="Diapositiva cargada" hidden />
+                <h3 id="demo-title">Listo para probar</h3>
+                <p id="demo-body">Escanea el QR de arriba y toca Siguiente o Atrás en tu celular.</p>
+              </div>
+
+              <div class="stage-controls">
+                <button id="demo-prev-btn" type="button" class="btn-inline">← Anterior</button>
+                <button id="demo-fullscreen-btn" type="button" class="btn-inline">Pantalla completa</button>
+                <button id="demo-next-btn" type="button" class="btn-inline btn-inline-dark">Siguiente →</button>
+              </div>
+            </div>
+
+            <details class="manual-details">
+              <summary>Conexión manual (emulador o respaldo sin cámara)</summary>
+              <div class="manual-grid">
+                <div><span>Servidor:</span> <code id="ws-url">-</code></div>
+                <div><span>Sala:</span> <code id="room-code-manual">-</code> · <span>Token:</span> <code id="token-code">-</code></div>
+                <div id="host-field-group" class="host-row" hidden>
+                  <label for="host-select">Adaptador local:</label>
+                  <select id="host-select"></select>
+                </div>
+                <button id="copy-payload-btn" type="button" class="btn-inline">Copiar JSON del QR</button>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
