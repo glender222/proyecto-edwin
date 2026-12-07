@@ -27,6 +27,11 @@ tareas:
     asignado: null
     hecha: false
     depende_de: T1
+  - id: T4
+    titulo: "App: elegir con qué se expone y mostrar solo los botones que sirven"
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
 
