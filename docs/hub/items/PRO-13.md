@@ -2,7 +2,7 @@
 id: PRO-13
 tipo: feature
 titulo: Conectar por Bluetooth, sin instalar nada en la laptop (Android)
-estado: propuesta
+estado: cancelada
 owner: glender222
 modulos:
   - android/app/src/main/kotlin
@@ -33,15 +33,4 @@ tareas:
 ramas_vinculadas: []
 ---
 
-**Para qué:** que la laptop no necesite ningún programa. El celular se conecta como un teclado Bluetooth, igual que los punteros de presentación, y envía las mismas teclas. No usa internet ni el servidor.
-
-**Límites**
-- Necesita Android 9 o superior, y no todos los modelos lo traen.
-- iPhone no permite que una app haga de teclado: ahí queda el QR.
-- La PC necesita Bluetooth.
-- Android corta la conexión si la app deja de estar en pantalla, así que el celular tiene que quedarse encendido.
-- El celular no ve qué programa está abierto; por eso la persona lo elige (PRO-12 T4).
-
-**Primero T1.** Si no funciona en equipos reales, este ítem se cancela y seguimos con el QR.
-
-Fuentes: [documentación de Android](https://developer.android.com/reference/android/bluetooth/BluetoothHidDevice), [foro de Apple](https://developer.apple.com/forums/thread/858265).
+**Cancelado.** El ponente está arriba, lejos de la laptop, y el Bluetooth no es confiable a esa distancia. La conexión es por Wi-Fi, con el programa en la laptop que proyecta.
