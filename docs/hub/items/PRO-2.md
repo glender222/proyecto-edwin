@@ -23,5 +23,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: null
+  - id: T4
+    titulo: Mantener la pantalla encendida y reconectar al desbloquear el celular
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
