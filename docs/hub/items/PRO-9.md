@@ -27,7 +27,7 @@ tareas:
   - id: T4
     titulo: Publicar el repositorio en GitHub
     asignado: null
-    hecha: false
+    hecha: true
     depende_de: null
 ramas_vinculadas: []
 ---
