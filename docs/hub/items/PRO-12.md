@@ -28,7 +28,7 @@ tareas:
     hecha: false
     depende_de: T1
   - id: T4
-    titulo: "App: elegir con qué se expone y mostrar solo los botones que sirven"
+    titulo: "App: mostrar qué programa se está controlando"
     asignado: null
     hecha: false
     depende_de: null
