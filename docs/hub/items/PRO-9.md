@@ -2,7 +2,7 @@
 id: PRO-9
 tipo: feature
 titulo: Primera versión funcional de PresentaControl
-estado: propuesta
+estado: hecha
 owner: glender222
 modulos:
   - lib
