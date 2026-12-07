@@ -28,6 +28,11 @@ tareas:
     asignado: null
     hecha: false
     depende_de: null
+  - id: T5
+    titulo: "Corregir el bloqueo: tras un fallo no se puede volver a escanear ni salir (hacer primero)"
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
 
