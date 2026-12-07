@@ -23,7 +23,7 @@ tareas:
     hecha: false
     depende_de: null
   - id: T3
-    titulo: Probar en PowerPoint, Google Slides, Canva y PDF
+    titulo: Probar en PowerPoint, Google Slides, Canva y PDF, con videos
     asignado: null
     hecha: false
     depende_de: T1
