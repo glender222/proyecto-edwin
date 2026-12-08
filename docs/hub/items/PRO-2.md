@@ -23,7 +23,7 @@ tareas:
   - id: T3
     titulo: Detectar una conexión muerta y mostrar si la laptop de verdad responde
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T4
     titulo: Mantener la pantalla encendida y reconectar al desbloquear el celular
