@@ -28,7 +28,7 @@ tareas:
   - id: T4
     titulo: Mantener la pantalla encendida y reconectar al desbloquear el celular
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T5
     titulo: "Corregir el bloqueo: tras un fallo no se puede volver a escanear ni salir (hacer primero)"
