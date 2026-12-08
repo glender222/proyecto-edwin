@@ -17,7 +17,7 @@ tareas:
     depende_de: null
   - id: T2
     titulo: Probar caída y regreso del servidor
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: T1
   - id: T3
