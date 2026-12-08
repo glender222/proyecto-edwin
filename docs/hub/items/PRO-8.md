@@ -23,7 +23,7 @@ tareas:
   - id: T3
     titulo: Quitar API_BASE_URL, que no se usa
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T4
     titulo: Quitar del servidor el contador de diapositivas de demostración cuando nadie use la app anterior
