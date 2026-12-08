@@ -19,7 +19,7 @@ tareas:
     depende_de: null
   - id: T2
     titulo: Pantalla negra propia que funcione igual en todos los programas
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T3
