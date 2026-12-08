@@ -32,7 +32,7 @@ tareas:
     depende_de: null
   - id: T5
     titulo: "Corregir el bloqueo: tras un fallo no se puede volver a escanear ni salir (hacer primero)"
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
 ramas_vinculadas: []
