@@ -23,7 +23,7 @@ tareas:
     depende_de: null
   - id: T2
     titulo: "Laptop: código en grande, que se oculta al conectar, y botón «Nuevo ponente»"
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: T1
   - id: T3
