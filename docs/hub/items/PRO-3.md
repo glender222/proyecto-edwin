@@ -28,7 +28,7 @@ tareas:
   - id: T4
     titulo: Confirmar al celular cada tecla presionada y descartar las atrasadas
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T5
     titulo: Minimizar la ventana sola cuando se conecta el celular
