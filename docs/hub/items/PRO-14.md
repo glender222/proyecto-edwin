@@ -47,4 +47,8 @@ ramas_vinculadas: []
 3. Si se corta la red o se cierra la app, vuelve sola, sin escribir el código otra vez.
 4. Para el siguiente, quien maneja la laptop pulsa «Nuevo ponente».
 
-Incluye lo que hace falta para que sea confiable en vivo: PRO-1 (T1, T2 y T5), PRO-2, PRO-3 y PRO-12.
+Incluye lo que hace falta para que sea confiable en vivo: PRO-1 (T1, T2, T4 y T5), PRO-2, PRO-3 y PRO-12.
+
+**Estado:** T1, T2 y T3 están hechas en la rama local, sin subir todavía. Probado de punta a punta con la app en un Android 16 emulado, el servidor y el programa de Linux moviendo una presentación de LibreOffice.
+
+**Al publicarlo:** primero el servidor, después el programa y la app. El servidor nuevo acepta el programa y la app anteriores; el servidor anterior no reconoce el código de 6 números.
