@@ -2,7 +2,7 @@
 id: PRO-2
 tipo: bug
 titulo: La app móvil se queda trabada si la conexión falla una vez
-estado: propuesta
+estado: en_curso
 owner: glender222
 modulos:
   - lib/core/remote/remote_client.dart
@@ -38,15 +38,14 @@ tareas:
 ramas_vinculadas: []
 ---
 
-**Prioridad 1.** Es lo que más rompe el flujo de controlar la presentación.
+**Estado:** resuelto en la rama de PRO-14, que todavía no está en `main`. Comprobado con la app real en un Android 16 emulado. Lo de iPhone sigue en PRO-4 T4.
 
-**Qué pasa hoy** (comprobado con la interfaz real de la app, en una PC)
-- Si el primer escaneo falla, los siguientes no hacen nada aunque todo funcione. Solo sirve cerrar y abrir la app.
-- Tras un corte de 5 s, la app no vuelve a conectar y el botón para escanear otra vez tampoco responde.
-- El celular muestra «Conectado» y «✓» aunque no haya ninguna laptop conectada.
+**Qué pasaba** (comprobado con la interfaz real de la app, en una PC)
+- Si el primer escaneo fallaba, los siguientes no hacían nada aunque todo funcionara. Solo servía cerrar y abrir la app.
+- Tras un corte de 5 s, la app no volvía a conectar y el botón para escanear otra vez tampoco respondía.
+- El celular mostraba «Conectado» y «✓» aunque no hubiera ninguna laptop conectada.
+- Nada mantenía la pantalla encendida ni reaccionaba al desbloquear.
 
-**Visto en el código, sin probar en un celular:** nada mantiene la pantalla encendida ni reacciona al desbloquear.
+**Causa del bloqueo:** en `lib/core/remote/remote_client.dart` se esperaba `sink.close()`, que con `web_socket_channel` 3.0.3 nunca termina si el canal no llegó a conectar.
 
-**Causa del bloqueo:** en `lib/core/remote/remote_client.dart`, `_closeChannel()` espera `sink.close()`, que con `web_socket_channel` 3.0.3 nunca termina si el canal no llegó a conectar.
-
-**Cómo debe quedar:** reintenta sola sin límite, reconecta al desbloquear, muestra si la laptop de verdad responde y solo pone «✓» cuando la laptop presionó la tecla (necesita PRO-1 T5 y PRO-3 T4).
+**Cómo queda:** reintenta sola sin límite, reconecta al desbloquear, muestra si la laptop de verdad responde y avisa si un toque no llegó.
