@@ -2,7 +2,7 @@
 id: PRO-1
 tipo: bug
 titulo: Reforzar la estabilidad y validación del servidor
-estado: propuesta
+estado: en_curso
 owner: glender222
 modulos:
   - laptop-receiver/server.mjs
@@ -35,3 +35,5 @@ tareas:
     depende_de: null
 ramas_vinculadas: []
 ---
+
+**Estado:** T1, T2, T4 y T5 están resueltas en la rama de PRO-14, que todavía no está en `main`. Queda T3.
