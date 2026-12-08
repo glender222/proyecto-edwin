@@ -10,7 +10,7 @@ modulos:
 tareas:
   - id: T1
     titulo: Validar las entradas HTTP y WebSocket y manejar sus errores
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T2
