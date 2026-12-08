@@ -15,7 +15,7 @@ tareas:
   - id: T1
     titulo: Reconocer el programa que está al frente y enviar su atajo para iniciar
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T2
     titulo: Pantalla negra propia que funcione igual en todos los programas
