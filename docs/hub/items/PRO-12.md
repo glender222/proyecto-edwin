@@ -20,7 +20,7 @@ tareas:
   - id: T2
     titulo: Pantalla negra propia que funcione igual en todos los programas
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T3
     titulo: Probar en PowerPoint, Google Slides, Canva y PDF, con videos
