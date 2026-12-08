@@ -26,7 +26,7 @@ tareas:
     hecha: false
     depende_de: null
   - id: T4
-    titulo: Quitar o hacer real el contador de diapositivas de demostración
+    titulo: Quitar del servidor el contador de diapositivas de demostración cuando nadie use la app anterior
     asignado: null
     hecha: false
     depende_de: null
