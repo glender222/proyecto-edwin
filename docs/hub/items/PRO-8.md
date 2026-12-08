@@ -22,7 +22,7 @@ tareas:
     depende_de: T1
   - id: T3
     titulo: Quitar API_BASE_URL, que no se usa
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T4
