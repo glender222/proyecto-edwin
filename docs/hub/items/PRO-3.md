@@ -27,7 +27,7 @@ tareas:
     depende_de: T1
   - id: T4
     titulo: Confirmar al celular cada tecla presionada y descartar las atrasadas
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T5
