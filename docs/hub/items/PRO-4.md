@@ -22,5 +22,10 @@ tareas:
     asignado: null
     hecha: false
     depende_de: T1
+  - id: T4
+    titulo: Mantener la pantalla encendida y recordar la sesión en iPhone (hoy solo en Android, lib/core/device/device.dart)
+    asignado: null
+    hecha: false
+    depende_de: null
 ramas_vinculadas: []
 ---
