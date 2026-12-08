@@ -29,7 +29,7 @@ tareas:
   - id: T3
     titulo: "App: escribir el código y volver sola a la presentación"
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: T1
   - id: T4
     titulo: Probar el flujo completo con una presentación real
