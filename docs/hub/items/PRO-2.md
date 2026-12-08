@@ -13,7 +13,7 @@ tareas:
   - id: T1
     titulo: Seguir reintentando con espera creciente cuando falla la reconexión
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T2
     titulo: Probar caída y regreso del servidor
