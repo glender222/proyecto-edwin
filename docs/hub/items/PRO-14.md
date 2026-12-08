@@ -24,7 +24,7 @@ tareas:
   - id: T2
     titulo: "Laptop: código en grande, que se oculta al conectar, y botón «Nuevo ponente»"
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: T1
   - id: T3
     titulo: "App: escribir el código y volver sola a la presentación"
