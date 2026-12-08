@@ -30,7 +30,7 @@ tareas:
     depende_de: T1
   - id: T5
     titulo: Detectar conexiones muertas, reabrir la sala de la laptop tras un reinicio y reenviar su confirmación
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
 ramas_vinculadas: []
