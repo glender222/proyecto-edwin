@@ -16,7 +16,7 @@ tareas:
   - id: T2
     titulo: Agregar límites de uso y de tamaño de mensajes
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T3
     titulo: Revisar el acceso a la sala por defecto en modo nube
