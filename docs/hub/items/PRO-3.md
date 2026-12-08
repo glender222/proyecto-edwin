@@ -18,7 +18,7 @@ tareas:
   - id: T2
     titulo: Crear sala nueva aunque se pida durante una reconexión
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T3
     titulo: Probar ambos casos en Go y Node.js
