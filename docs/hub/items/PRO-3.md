@@ -33,7 +33,7 @@ tareas:
   - id: T5
     titulo: Minimizar la ventana sola cuando se conecta el celular
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
 ramas_vinculadas: []
 ---
