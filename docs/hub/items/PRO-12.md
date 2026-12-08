@@ -14,7 +14,7 @@ modulos:
 tareas:
   - id: T1
     titulo: Reconocer el programa que está al frente y enviar su atajo para iniciar
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T2
