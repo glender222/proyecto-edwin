@@ -23,7 +23,7 @@ tareas:
   - id: T3
     titulo: Probar ambos casos en Go y Node.js
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: T1
   - id: T4
     titulo: Confirmar al celular cada tecla presionada y descartar las atrasadas
