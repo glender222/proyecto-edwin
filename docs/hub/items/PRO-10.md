@@ -44,7 +44,7 @@ tareas:
     depende_de: T1
   - id: T7
     titulo: "Página de inicio: que el QR de la demo no se confunda con el que controla la presentación"
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T8
