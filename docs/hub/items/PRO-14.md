@@ -32,7 +32,7 @@ tareas:
     hecha: true
     depende_de: T1
   - id: T4
-    titulo: Probar el flujo completo con una presentación real
+    titulo: Probar en un Windows real con PowerPoint, Canva y Google Slides, y con un celular físico
     asignado: null
     hecha: false
     depende_de: T3
