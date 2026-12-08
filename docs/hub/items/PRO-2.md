@@ -18,7 +18,7 @@ tareas:
   - id: T2
     titulo: Probar caída y regreso del servidor
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: T1
   - id: T3
     titulo: Detectar una conexión muerta y mostrar si la laptop de verdad responde
