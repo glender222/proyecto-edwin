@@ -15,7 +15,7 @@ tareas:
     depende_de: null
   - id: T2
     titulo: Agregar límites de uso y de tamaño de mensajes
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T3
