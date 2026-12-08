@@ -17,7 +17,7 @@ tareas:
     depende_de: null
   - id: T2
     titulo: Crear sala nueva aunque se pida durante una reconexión
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T3
