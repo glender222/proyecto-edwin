@@ -25,7 +25,7 @@ tareas:
     depende_de: null
   - id: T4
     titulo: Cubrir los casos de error con pruebas
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: T1
   - id: T5
