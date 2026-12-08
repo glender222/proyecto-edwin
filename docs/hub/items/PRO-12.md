@@ -29,7 +29,7 @@ tareas:
     depende_de: T1
   - id: T4
     titulo: "App: mostrar qué programa se está controlando"
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T5
