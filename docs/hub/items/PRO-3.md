@@ -2,11 +2,12 @@
 id: PRO-3
 tipo: bug
 titulo: La laptop salta diapositivas tras un corte y no avisa del celular conectado
-estado: propuesta
+estado: en_curso
 owner: glender222
 modulos:
   - desktop-app/protocol.go
   - desktop-app/protocol_test.go
+  - desktop-app/view.go
   - desktop-app/ui_windows.go
   - desktop-app/ui_linux.go
 tareas:
@@ -38,11 +39,12 @@ tareas:
 ramas_vinculadas: []
 ---
 
-**Qué pasa hoy** (comprobado en una simulación con el código real)
-- Si la laptop pierde el Wi-Fi, los toques se acumulan y al volver se presionan todos de golpe: en 20 s de corte, 4 diapositivas de más.
-- Nunca muestra que el celular se conectó.
-- No confirma que presionó la tecla, así que el celular no puede saberlo.
+**Estado:** resuelto en la rama de PRO-14, que todavía no está en `main`.
 
-**Visto en el código:** si se pide un código nuevo mientras está reconectando, no hace caso. Tampoco se minimiza, y las teclas van a la ventana que está al frente.
+**Qué pasaba** (comprobado en una simulación con el código real)
+- Si la laptop perdía el Wi-Fi, los toques se acumulaban y al volver se presionaban todos de golpe: en 20 s de corte, 4 diapositivas de más.
+- Nunca mostraba que el celular se había conectado.
+- No confirmaba que había presionado la tecla, así que el celular no podía saberlo.
+- Si se pedía un código nuevo mientras reconectaba, no hacía caso.
 
-**Cómo debe quedar:** avisa «Celular conectado», se quita del medio, confirma cada tecla y descarta las atrasadas (junto con PRO-1 T5).
+**Cómo queda:** avisa que el ponente está conectado, se quita del medio, confirma cada tecla y descarta las atrasadas.
