@@ -26,7 +26,7 @@ tareas:
   - id: T4
     titulo: Cubrir los casos de error con pruebas
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: T1
   - id: T5
     titulo: Detectar conexiones muertas, reabrir la sala de la laptop tras un reinicio y reenviar su confirmación
