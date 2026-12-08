@@ -22,7 +22,7 @@ tareas:
     depende_de: T1
   - id: T3
     titulo: Detectar una conexión muerta y mostrar si la laptop de verdad responde
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T4
