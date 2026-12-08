@@ -28,7 +28,7 @@ tareas:
     depende_de: T1
   - id: T3
     titulo: "App: escribir el código y volver sola a la presentación"
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: T1
   - id: T4
