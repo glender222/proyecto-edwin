@@ -11,7 +11,7 @@ tareas:
   - id: T1
     titulo: Validar las entradas HTTP y WebSocket y manejar sus errores
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T2
     titulo: Agregar límites de uso y de tamaño de mensajes
