@@ -22,7 +22,7 @@ tareas:
     depende_de: null
   - id: T3
     titulo: Probar ambos casos en Go y Node.js
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: T1
   - id: T4
