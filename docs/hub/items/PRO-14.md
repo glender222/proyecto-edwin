@@ -19,7 +19,7 @@ tareas:
   - id: T1
     titulo: "Servidor: entrar con el código, un celular a la vez y límite de intentos"
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T2
     titulo: "Laptop: código en grande, que se oculta al conectar, y botón «Nuevo ponente»"
