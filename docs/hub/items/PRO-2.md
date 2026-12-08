@@ -27,7 +27,7 @@ tareas:
     depende_de: null
   - id: T4
     titulo: Mantener la pantalla encendida y reconectar al desbloquear el celular
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T5
