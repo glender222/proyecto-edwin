@@ -12,7 +12,7 @@ modulos:
 tareas:
   - id: T1
     titulo: Seguir reintentando con espera creciente cuando falla la reconexión
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T2
