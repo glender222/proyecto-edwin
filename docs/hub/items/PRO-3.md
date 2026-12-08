@@ -13,7 +13,7 @@ tareas:
   - id: T1
     titulo: Enviar a la app de escritorio la cantidad de celulares conectados (server.mjs, coordinar con PRO-1)
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T2
     titulo: Crear sala nueva aunque se pida durante una reconexión
