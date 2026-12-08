@@ -35,7 +35,7 @@ tareas:
   - id: T5
     titulo: Botón para reproducir y pausar videos
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
 ramas_vinculadas: []
 ---
