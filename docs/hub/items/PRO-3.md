@@ -12,7 +12,7 @@ modulos:
 tareas:
   - id: T1
     titulo: Enviar a la app de escritorio la cantidad de celulares conectados (server.mjs, coordinar con PRO-1)
-    asignado: null
+    asignado: glender222
     hecha: false
     depende_de: null
   - id: T2
