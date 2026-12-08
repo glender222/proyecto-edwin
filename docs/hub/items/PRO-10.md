@@ -45,7 +45,7 @@ tareas:
   - id: T7
     titulo: "Página de inicio: que el QR de la demo no se confunda con el que controla la presentación"
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T8
     titulo: Probar en un Android y un iPhone reales
