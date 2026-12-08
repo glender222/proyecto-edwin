@@ -30,7 +30,7 @@ tareas:
   - id: T4
     titulo: "App: mostrar qué programa se está controlando"
     asignado: glender222
-    hecha: false
+    hecha: true
     depende_de: null
   - id: T5
     titulo: Botón para reproducir y pausar videos
